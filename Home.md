@@ -4,6 +4,9 @@
 # Synchronous work time
 5:00 PM Fridays and Saturdays
 
+# Communication Method
+We are using Discord calls for meetings. If Discord is unavailable, we will use Zoom (link sent in email). If you're locked out of your Discord account, you will need to let the instructor know.
+
 ### 9/24/2024 Meeting Notes:
 
 Attendance:
