@@ -28,3 +28,14 @@ Created problem statements google doc and added link in README.md
 Came up with team name "Creative Team Name"
 
 Sent out google calendar invites to team members and instructor. Meeting times: **Tuesday and Wednesday 5PM**, Synchronous work time: **Fridays and Saturdays 5PM**
+
+### 10/1/2024 Meeting Notes:
+Attendance: Everyone
+
+Accomplished:
+
+Discussed app summary
+
+Discussed creating flow charts in google docs
+
+Discussed remaining GitHub issues.
