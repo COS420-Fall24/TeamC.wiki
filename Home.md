@@ -39,3 +39,16 @@ Discussed app summary
 Discussed creating flow charts in google docs
 
 Discussed remaining GitHub issues.
+
+### 10/5/2024 Meeting Notes:
+Attendance: Everyone
+
+Accomplished:
+
+Opened more Github issues
+
+Added Kanban board
+
+Added description to all Github issues
+
+Discussed Deliverable 1 with Dr. Greg
