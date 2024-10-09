@@ -52,3 +52,14 @@ Added Kanban board
 Added description to all Github issues
 
 Discussed Deliverable 1 with Dr. Greg
+
+### 10/9/2024 Meeting Notes:
+Attendance: Everyone
+
+Accomplished:
+
+Imported UI mockups to SRS document
+
+Completed Sprint Review
+
+Turned in Deliverable 1
