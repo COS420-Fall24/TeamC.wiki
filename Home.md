@@ -63,3 +63,11 @@ Imported UI mockups to SRS document
 Completed Sprint Review
 
 Turned in Deliverable 1
+
+### 10/15/2024 Meeting Notes:
+Attendance: 
+Ben Yandell 
+Nathan Green
+
+Accomplished:
+Added and assigned issues for deliverable 2
