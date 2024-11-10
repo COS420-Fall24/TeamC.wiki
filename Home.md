@@ -7,6 +7,13 @@
 # Communication Method
 We are using Discord calls for meetings. If Discord is unavailable, we will use Zoom (link sent in email). If you're locked out of your Discord account, you will need to let the instructor know.
 
+# Quality checking policy
+
+The quality checker assigned to an issue can be viewed under Quality Reviewer.
+The assignee will move the issue to the Quality Checking column on the Kanban and @mention the quality checker after the task is complete, explaining what was done. 
+The quality checker may view grading information in the issue description. Minor changes can be made by the quality checker, but the assignee should be informed if larger fixes are needed.
+
+
 ### 9/24/2024 Meeting Notes:
 
 Attendance:
@@ -71,3 +78,12 @@ Nathan Green
 
 Accomplished:
 Added and assigned issues for deliverable 2
+
+### 11/9/2024 Meeting Notes:
+Attendance: 
+Ben Yandell 
+Joshua Lopez
+Jayden LeCorps
+
+Accomplished:
+Discussed remaining deliverable 3 Issues
